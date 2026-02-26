@@ -1,6 +1,7 @@
 /*------------------------------------------------------------
 This is  my attempt to implement a malloc function.
-Mostly following K&R book, but the detail of the implementation may be different.
+Mostly following K&R book, but the detail of
+the implementation may be different.
 ------------------------------------------------------------*/
 
 #include "myalloc.h"

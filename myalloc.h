@@ -2,7 +2,6 @@
 #include <stddef.h>
 #define MIN_SIZE 128
 
-
 typedef struct header Header;
 
 struct header {
